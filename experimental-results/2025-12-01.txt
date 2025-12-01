@@ -1,0 +1,199 @@
+using seed: 21527844773209
+
+uniform distribution, added linearly
+deterministic:  avg error 0.25% max error 0.81%
+deterministic:  avg error 0.32% max error 0.91%
+deterministic:  avg error 0.24% max error 0.72%
+deterministic:  avg error 0.17% max error 0.66%
+deterministic:  avg error 0.15% max error 0.62%
+deterministic:  avg error 0.15% max error 0.61%
+deterministic:  avg error 0.18% max error 0.79%
+deterministic:  avg error 0.16% max error 0.71%
+deterministic:  avg error 0.15% max error 0.68%
+deterministic:  avg error 0.26% max error 0.86%
+original:       avg error 0.18% max error 0.69%
+original:       avg error 0.20% max error 0.86%
+original:       avg error 0.29% max error 0.89%
+original:       avg error 0.42% max error 1.03%
+original:       avg error 0.27% max error 0.87%
+original:       avg error 0.31% max error 0.94%
+original:       avg error 0.28% max error 0.84%
+original:       avg error 0.16% max error 0.72%
+original:       avg error 0.16% max error 0.67%
+original:       avg error 0.28% max error 0.89%
+
+uniform distribution, added randomly
+deterministic:  avg error 0.19% max error 0.70%
+deterministic:  avg error 0.18% max error 0.73%
+deterministic:  avg error 0.16% max error 0.65%
+deterministic:  avg error 0.23% max error 0.84%
+deterministic:  avg error 0.17% max error 0.70%
+deterministic:  avg error 0.17% max error 0.78%
+deterministic:  avg error 0.23% max error 0.86%
+deterministic:  avg error 0.16% max error 0.71%
+deterministic:  avg error 0.16% max error 0.72%
+deterministic:  avg error 0.31% max error 0.89%
+original:       avg error 0.16% max error 0.67%
+original:       avg error 0.34% max error 0.98%
+original:       avg error 0.22% max error 0.86%
+original:       avg error 0.18% max error 0.74%
+original:       avg error 0.15% max error 0.67%
+original:       avg error 0.20% max error 0.85%
+original:       avg error 0.17% max error 0.65%
+original:       avg error 0.18% max error 0.71%
+original:       avg error 0.17% max error 0.68%
+original:       avg error 0.24% max error 0.80%
+
+uniform distribution, added sequentially
+deterministic:  avg error 0.10% max error 0.35%
+deterministic:  avg error 0.09% max error 0.37%
+deterministic:  avg error 0.11% max error 0.46%
+deterministic:  avg error 0.12% max error 0.46%
+deterministic:  avg error 0.11% max error 0.39%
+deterministic:  avg error 0.11% max error 0.45%
+deterministic:  avg error 0.09% max error 0.33%
+deterministic:  avg error 0.12% max error 0.45%
+deterministic:  avg error 0.09% max error 0.36%
+deterministic:  avg error 0.13% max error 0.44%
+original:       avg error 0.10% max error 0.37%
+original:       avg error 0.12% max error 0.44%
+original:       avg error 0.11% max error 0.39%
+original:       avg error 0.08% max error 0.34%
+original:       avg error 0.10% max error 0.39%
+original:       avg error 0.09% max error 0.35%
+original:       avg error 0.09% max error 0.40%
+original:       avg error 0.09% max error 0.35%
+original:       avg error 0.09% max error 0.38%
+original:       avg error 0.11% max error 0.39%
+
+gaussian distribution, added linearly
+deterministic:  avg error 0.17% max error 0.76%
+deterministic:  avg error 0.20% max error 0.79%
+deterministic:  avg error 0.19% max error 0.74%
+deterministic:  avg error 0.15% max error 0.64%
+deterministic:  avg error 0.18% max error 0.66%
+deterministic:  avg error 0.25% max error 0.85%
+deterministic:  avg error 0.25% max error 0.91%
+deterministic:  avg error 0.15% max error 0.71%
+deterministic:  avg error 0.21% max error 0.78%
+deterministic:  avg error 0.26% max error 0.95%
+original:       avg error 0.16% max error 0.71%
+original:       avg error 0.40% max error 1.09%
+original:       avg error 0.31% max error 0.96%
+original:       avg error 0.27% max error 0.86%
+original:       avg error 0.18% max error 0.74%
+original:       avg error 0.21% max error 0.74%
+original:       avg error 0.15% max error 0.65%
+original:       avg error 0.21% max error 0.82%
+original:       avg error 0.21% max error 0.73%
+original:       avg error 0.16% max error 0.63%
+
+gaussian distribution, added randomly
+deterministic:  avg error 0.25% max error 0.76%
+deterministic:  avg error 0.17% max error 0.69%
+deterministic:  avg error 0.37% max error 1.08%
+deterministic:  avg error 0.20% max error 0.71%
+deterministic:  avg error 0.17% max error 0.78%
+deterministic:  avg error 0.16% max error 0.67%
+deterministic:  avg error 0.17% max error 0.63%
+deterministic:  avg error 0.34% max error 1.02%
+deterministic:  avg error 0.19% max error 0.74%
+deterministic:  avg error 0.23% max error 0.92%
+original:       avg error 0.23% max error 0.79%
+original:       avg error 0.23% max error 0.78%
+original:       avg error 0.25% max error 0.86%
+original:       avg error 0.18% max error 0.60%
+original:       avg error 0.17% max error 0.71%
+original:       avg error 0.32% max error 0.89%
+original:       avg error 0.16% max error 0.73%
+original:       avg error 0.35% max error 0.86%
+original:       avg error 0.18% max error 0.71%
+original:       avg error 0.19% max error 0.73%
+
+gaussian distribution, added sequentially
+deterministic:  avg error 0.11% max error 0.41%
+deterministic:  avg error 0.13% max error 0.54%
+deterministic:  avg error 0.11% max error 0.45%
+deterministic:  avg error 0.09% max error 0.34%
+deterministic:  avg error 0.11% max error 0.40%
+deterministic:  avg error 0.11% max error 0.45%
+deterministic:  avg error 0.10% max error 0.40%
+deterministic:  avg error 0.11% max error 0.41%
+deterministic:  avg error 0.10% max error 0.45%
+deterministic:  avg error 0.10% max error 0.38%
+original:       avg error 0.12% max error 0.43%
+original:       avg error 0.10% max error 0.40%
+original:       avg error 0.11% max error 0.40%
+original:       avg error 0.09% max error 0.37%
+original:       avg error 0.09% max error 0.34%
+original:       avg error 0.09% max error 0.35%
+original:       avg error 0.12% max error 0.46%
+original:       avg error 0.10% max error 0.38%
+original:       avg error 0.10% max error 0.40%
+original:       avg error 0.10% max error 0.39%
+
+skewed gaussian distribution, added linearly
+deterministic:  avg error 10.67% max error 60.52%
+deterministic:  avg error 10.85% max error 59.71%
+deterministic:  avg error 10.48% max error 60.54%
+deterministic:  avg error 10.48% max error 60.26%
+deterministic:  avg error 10.47% max error 60.44%
+deterministic:  avg error 10.48% max error 60.29%
+deterministic:  avg error 10.99% max error 59.48%
+deterministic:  avg error 10.52% max error 60.16%
+deterministic:  avg error 10.69% max error 60.25%
+deterministic:  avg error 10.56% max error 60.43%
+original:       avg error 10.51% max error 60.61%
+original:       avg error 10.50% max error 59.77%
+original:       avg error 10.52% max error 60.36%
+original:       avg error 10.45% max error 60.52%
+original:       avg error 10.60% max error 60.07%
+original:       avg error 10.62% max error 60.46%
+original:       avg error 10.58% max error 59.91%
+original:       avg error 10.52% max error 60.55%
+original:       avg error 10.76% max error 60.07%
+original:       avg error 10.73% max error 59.95%
+
+skewed gaussian distribution, added randomly
+deterministic:  avg error 2.50% max error 15.70%
+deterministic:  avg error 2.45% max error 15.16%
+deterministic:  avg error 2.47% max error 14.78%
+deterministic:  avg error 2.62% max error 15.07%
+deterministic:  avg error 2.47% max error 14.89%
+deterministic:  avg error 2.49% max error 15.34%
+deterministic:  avg error 2.47% max error 15.33%
+deterministic:  avg error 2.46% max error 14.75%
+deterministic:  avg error 2.50% max error 15.17%
+deterministic:  avg error 2.63% max error 15.53%
+original:       avg error 2.56% max error 15.24%
+original:       avg error 2.56% max error 14.96%
+original:       avg error 2.51% max error 15.71%
+original:       avg error 2.46% max error 15.16%
+original:       avg error 2.46% max error 14.98%
+original:       avg error 2.45% max error 15.06%
+original:       avg error 2.53% max error 15.37%
+original:       avg error 2.47% max error 15.16%
+original:       avg error 2.50% max error 14.97%
+original:       avg error 2.52% max error 15.88%
+
+skewed gaussian distribution, added sequentially
+deterministic:  avg error 7.01% max error 40.12%
+deterministic:  avg error 6.95% max error 40.12%
+deterministic:  avg error 6.96% max error 40.40%
+deterministic:  avg error 7.01% max error 40.31%
+deterministic:  avg error 7.00% max error 40.12%
+deterministic:  avg error 6.97% max error 40.22%
+deterministic:  avg error 6.94% max error 40.40%
+deterministic:  avg error 6.99% max error 40.22%
+deterministic:  avg error 6.95% max error 40.40%
+deterministic:  avg error 6.99% max error 40.31%
+original:       avg error 6.99% max error 40.40%
+original:       avg error 6.98% max error 40.40%
+original:       avg error 6.97% max error 40.40%
+original:       avg error 6.98% max error 40.22%
+original:       avg error 7.03% max error 40.12%
+original:       avg error 6.97% max error 40.31%
+original:       avg error 7.05% max error 40.12%
+original:       avg error 6.94% max error 40.40%
+original:       avg error 7.04% max error 40.12%
+original:       avg error 7.00% max error 40.31%
