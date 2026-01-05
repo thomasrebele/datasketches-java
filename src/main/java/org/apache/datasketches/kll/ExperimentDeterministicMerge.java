@@ -9,6 +9,7 @@ import java.util.Arrays;
 import java.util.List;
 import java.util.Optional;
 import java.util.Random;
+import java.util.concurrent.atomic.AtomicLong;
 
 public class ExperimentDeterministicMerge {
 
@@ -184,13 +185,16 @@ public class ExperimentDeterministicMerge {
    * @param seed if no seed is specified, i.e., Optional.empty(), then use {@link KllFloatsSketch#merge(KllSketch)}
    */
   public static KllFloatsSketch merge(List<byte[]> sketches, Optional<Long> seed) {
-    KllFloatsSketch start = KllFloatsSketch.newHeapInstance();
-
     Random random = seed.isEmpty() ? null : new Random(seed.get());
+    return merge(sketches, random);
+  }
+
+  private static KllFloatsSketch merge(List<byte[]> sketches, Random random) {
+    KllFloatsSketch start = KllFloatsSketch.newHeapInstance();
     for(byte[] b : sketches) {
       byte[] copy = Arrays.copyOf(b, b.length);
       KllFloatsSketch toAdd = KllFloatsSketch.heapify(MemorySegment.ofArray(copy));
-      if(seed.isEmpty()) {
+      if(random == null) {
         start.merge(toAdd);
       }
       else {
@@ -199,6 +203,39 @@ public class ExperimentDeterministicMerge {
     }
     return start;
   }
+
+  /**
+   * Merges the sketches with a deterministic mock random number generator.
+   * The RNG alternatively returns 0 and 1, i.e., it only produces the following two series:
+   * <ul>
+   *   <li>0,1,0,1,0,1,0,1,etc.</li>
+   *   <li>1,0,1,0,1,0,1,0,etc.</li>
+   * </ul>
+   */
+  public static KllFloatsSketch mergeAlternating(List<byte[]> sketches, long seed) {
+    AtomicLong counter = new AtomicLong(Math.abs(seed));
+    Random random = new Random(1) {
+      @Override
+      public int nextInt(int bond) {
+        long i = counter.incrementAndGet();
+        return (int)(i%2);
+      }
+    };
+
+    return merge(sketches, random);
+  }
+
+  private static KllFloatsSketch mergeIncorrectUseOfRNG(List<byte[]> sketches, long seed) {
+    KllFloatsSketch start = KllFloatsSketch.newHeapInstance();
+    for(byte[] b : sketches) {
+      Random random = new Random(seed);
+      byte[] copy = Arrays.copyOf(b, b.length);
+      KllFloatsSketch toAdd = KllFloatsSketch.heapify(MemorySegment.ofArray(copy));
+      start.merge(toAdd, random);
+    }
+    return start;
+  }
+
 
   static void main() {
     long seed = System.nanoTime();
@@ -282,11 +319,25 @@ public class ExperimentDeterministicMerge {
       System.out.println("deterministic:  " + deterministicError);
     }
 
+    long alternatingSeed = r.nextLong();
+    for (int i = 0; i < 4; i++) {
+      KllFloatsSketch alternatingMerge = mergeAlternating(sketches, alternatingSeed+i);
+      RankError originalError = d.calculateError(alternatingMerge);
+      System.out.println("alternating:       " + originalError);
+    }
+
     for (int i = 0; i < 10; i++) {
       KllFloatsSketch originalMerge = merge(sketches, Optional.empty());
       RankError originalError = d.calculateError(originalMerge);
       System.out.println("original:       " + originalError);
     }
+
+    for (int i = 0; i < 3; i++) {
+      KllFloatsSketch incorrectMerge = mergeIncorrectUseOfRNG(sketches, r.nextLong());
+      RankError originalError = d.calculateError(incorrectMerge);
+      System.out.println("incorrect use of RNG:       " + originalError);
+    }
+
     System.out.println();
   }
 
