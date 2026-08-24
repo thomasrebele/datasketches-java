@@ -218,7 +218,7 @@ public class ExperimentDeterministicMerge {
       @Override
       public int nextInt(int bond) {
         long i = counter.incrementAndGet();
-        return (int)(i%2);
+        return (int)((i%3)%2);
       }
     };
 

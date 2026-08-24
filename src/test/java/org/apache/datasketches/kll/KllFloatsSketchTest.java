@@ -745,6 +745,19 @@ public class KllFloatsSketchTest {
     assertEquals(digests.size(), 1);
   }
 
+
+  @Test
+  public void missingInterpolationDemo() {
+    KllFloatsSketch kll = KllFloatsSketch.newHeapInstance();
+    for(int i=0; i<100_000; i++) {
+      kll.update((float)i);
+    }
+
+    for(int i=1000; i<2000; i++) {
+      System.out.println(kll.getSortedView().getRank((float)i, EXCLUSIVE));
+    }
+  }
+
   private final static boolean enablePrinting = false;
 
   /**
